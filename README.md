@@ -1,3 +1,9 @@
+# ⛴ Hazrat Ali
+
+# { CEO and Founder ✈ HMSoftTecH Innovation 🛫 } { 🚁 Researcher | 💻 Programmer | 🚀 Entrepreneur | 🛸Businessman } 
+
+
+
 🩺 Kidney Disease Classification — Deep Learning for Medical Diagnosis
 
 Kidney-Disease-Classification-Deep-Learning-Project is a medical AI project that uses deep learning techniques to classify kidney diseases from medical imaging data. The system leverages convolutional neural networks (CNNs) to automatically learn patterns from medical images and assist in early detection and diagnosis.
